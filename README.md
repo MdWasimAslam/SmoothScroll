@@ -45,4 +45,4 @@ python -m venv .venv
 
 ## Releases (GitHub Actions)
 
-Pushing a version tag (e.g. `git tag v1.0.0 && git push origin v1.0.0`) automatically builds and attaches `SmoothScrollSetup.exe`, `SmoothScroll-Portable.zip`, and `smoothscroll.exe` to a GitHub Release.
+Pushing to `main` (or pushing a `v*` tag) automatically builds and attaches `SmoothScrollSetup.exe`, `SmoothScroll-Portable.zip`, and `smoothscroll.exe` to a GitHub Release.
