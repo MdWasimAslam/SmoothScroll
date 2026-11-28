@@ -1,0 +1,1 @@
+Portable mode: stores config.json next to smoothscroll.exe.
