@@ -26,8 +26,10 @@ jobs:
       - name: Create venv and install dependencies
         shell: pwsh
         run: |
+          Remove-Item .venv -Recurse -Force -ErrorAction SilentlyContinue
           python -m venv .venv
-          .\.venv\Scripts\pip install -r requirements.txt
+          .\.venv\Scripts\python -m pip install --upgrade pip
+          .\.venv\Scripts\python -m pip install -r requirements.txt
 
       - name: Ensure Inno Setup 6 is installed
         shell: pwsh
